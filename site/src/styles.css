@@ -428,7 +428,18 @@ html[lang=ja] h1,html[lang=ja] h2,html[lang=zh] h1,html[lang=zh] h2{word-break:a
 .chips button{background:none;border:1px solid var(--line);border-radius:999px;padding:8px 18px;font-size:15px;cursor:pointer;color:var(--ink-2);transition:border-color .3s,background .3s,color .3s}
 .chips button:hover{border-color:var(--copper)}
 .chips button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--ivory)}
-.pgrid{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:clamp(18px,2.4vw,34px)}
+.pr-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;margin-bottom:26px}
+.pr-count{color:var(--muted);font-size:15px}
+.pr-count b{color:var(--ink);font-weight:500}
+.cols{display:flex;gap:6px}
+.cols.mobile{display:none}
+.cols button{width:44px;height:44px;display:grid;place-items:center;padding:0;background:none;border:1px solid var(--line);border-radius:8px;cursor:pointer;color:var(--muted);transition:border-color .3s,background .3s,color .3s}
+.cols button:hover{border-color:var(--copper)}
+.cols button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--ivory)}
+.cols svg{fill:currentColor}
+.pgrid{--n:3;list-style:none;display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:clamp(18px,2.4vw,34px)}
+.pgrid.d2{--n:2}
+.pgrid.d4{--n:4}
 .pcard{animation:cardin .7s var(--ease) both}
 .pcard a{display:block}
 .pcard .ph{aspect-ratio:4/5;background:var(--sand-2);overflow:hidden;margin-bottom:16px}
@@ -465,5 +476,19 @@ html[dir=ltr] .pr-back .ar{transform:scaleX(-1)}
 @keyframes cardin{from{opacity:0;transform:translateY(18px)}}
 @keyframes fadein{from{opacity:0}}
 @keyframes shimmer{to{background-position:-200% 0}}
+@media (max-width:760px){
+  .cols.mobile{display:flex}
+  .cols.desktop{display:none}
+  .pgrid.m1{--n:1;gap:34px}
+  .pgrid.m2{--n:2;gap:28px 14px}
+  .pgrid.m3{--n:3;gap:22px 10px}
+  .pgrid.m2 .ph{margin-bottom:12px}
+  .pgrid.m2 h2{font-size:17px}
+  .pgrid.m2 .meta{font-size:13px}
+  .pgrid.m3 .ph{margin-bottom:8px}
+  .pgrid.m3 h2{font-size:14px;margin:3px 0 0;overflow-wrap:anywhere}
+  .pgrid.m3 .tag{font-size:11px;letter-spacing:0}
+  .pgrid.m3 .meta{display:none}
+}
 @media (max-width:900px){.pd{grid-template-columns:1fr}.pd-info{position:static}}
 @media (prefers-reduced-motion:reduce){.pcard,.pd-main img,.skel .ph,.skel .ln{animation:none}}

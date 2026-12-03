@@ -160,6 +160,8 @@
  "pr.brand": "Marque",
  "pr.cat": "Catégorie",
  "pr.all": "Tout",
+ "pr.count": "Produits :",
+ "pr.cols": "Produits par ligne",
  "pr.more": "Voir plus",
  "pr.empty": "Aucun produit pour le moment.",
  "pr.error": "Impossible de charger les produits.",

@@ -160,6 +160,8 @@
  "pr.brand": "Brand",
  "pr.cat": "Category",
  "pr.all": "All",
+ "pr.count": "Products:",
+ "pr.cols": "Products per row",
  "pr.more": "Show more",
  "pr.empty": "No products here yet.",
  "pr.error": "The products could not be loaded.",

@@ -160,6 +160,8 @@
  "pr.brand": "品牌",
  "pr.cat": "类别",
  "pr.all": "全部",
+ "pr.count": "产品数量：",
+ "pr.cols": "每行产品数",
  "pr.more": "查看更多",
  "pr.empty": "这里暂时还没有产品。",
  "pr.error": "无法加载产品。",
